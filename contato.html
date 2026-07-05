@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cafeteria Jesus </title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+
+    <div class="logo">
+        <img src="Images/Logo Café (1).png" alt="Logo do Café Aroma">
+        <h1> Cafeteria Jesus</h1>
+    </div>
+
+    <button class="menu-btn" id="menu-btn">
+        ☰
+    </button>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="cardapio.html">Cardápio</a></li>
+            <li><a href="sobre.html">História</a></li>
+            <li><a href="contato.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    </header>
+
+<main>
+
+<h2>Entre em Contato</h2>
+
+<form action="https://formspree.io/f/xwvdyeln" class="formulario-contato escondido" method="POST">
+        <label>Nome</label>
+        <input type="text" name="input-nome" />
+
+        <label>Email</label>
+        <input type="email" name="input-email" />
+
+        <label>Mensagem</label>
+        <textarea class="input-mensagem" name="input-mensagem"></textarea>
+
+        <button type="submit">Enviar</button>
+        </form>
+
+        <p class="feedback"></p>
+        <!-- fim do form -->
+    </section>
+
+</main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

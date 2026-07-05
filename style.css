@@ -1,0 +1,363 @@
+/* Cabeçalho */
+header{
+    background-color: #c2680e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo h1{
+    font-size: 28px;
+}
+
+nav ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: #d4a373;
+}
+
+/* Botão do menu */
+#menu-btn{
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Responsivo */
+@media (max-width:768px){
+
+    #menu-btn{
+        display: block;
+    }
+
+    #menu{
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: #6F4E37;
+    }
+
+    #menu.ativo{
+        display: block;
+    }
+
+    nav ul{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    nav li{
+        margin: 15px 0;
+    }
+
+}
+
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f5f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== Cabeçalho ===== */
+header {
+    background-color: #6F4E37;
+    color: white;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 60px;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+/* ===== Menu ===== */
+#menu ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#menu a:hover {
+    color: #D4A373;
+}
+
+/* Botão hambúrguer */
+#menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ===== Conteúdo ===== */
+main {
+    width: 90%;
+    margin: auto;
+    padding: 40px 0;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+div.bem-vindo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #6F4E37;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 5px;
+}
+
+div.container-imagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;      
+    min-height: 100vh;        
+    background-color: #f0f0f0; 
+}
+
+.cardapio-img {
+    max-width:100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+p.historia {
+    color:#000000;
+    font-size: 30px;
+    font-weight: bold;    
+    background-color: #D4A373;
+    display: flex;
+    padding: 15px;
+}
+
+div.historiaCompleta {
+    p{
+        margin-bottom: 20px;
+    }
+    background-color: #e2dcd5be;
+    padding: 50px;
+}
+
+/* ===== Banner ===== */
+.banner img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ===== Cards ===== */
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,.2);
+
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h3 {
+    margin: 15px;
+}
+
+.card p {
+    margin: 15px;
+}
+
+/* ===== Botão ===== */
+.botao {
+    display: inline-block;
+    background: #6F4E37;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background: #4E342E;
+}
+
+/* ===== Formulário ===== */
+form {
+    max-width: 600px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+button {
+    background: #6F4E37;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4E342E;
+}
+
+/* ===== Rodapé ===== */
+footer{
+    background-color: #6F4E37;
+    text-align: center;
+    padding: 40px;
+    margin-top: 500px;
+    color: #f6f7f8;
+    font-size: 14px;
+}
+
+
+/* ===== Botão voltar ao topo ===== */
+#btnTopo {
+    display: none;
+
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+    border: none;
+
+    background: #6F4E37;
+    color: white;
+
+    cursor: pointer;
+    font-size: 22px;
+}
+
+#btnTopo:hover {
+    background: #4E342E;
+}
+
+/* ===== Responsivo ===== */
+@media (max-width:768px){
+
+    header{
+        flex-wrap: wrap;
+    }
+
+    #menu-btn{
+        display:block;
+    }
+
+    #menu{
+        display:none;
+        width:100%;
+        margin-top:20px;
+    }
+
+    #menu.ativo{
+        display:block;
+    }
+
+    #menu ul{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+}
+
+img.imagem-comida {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
